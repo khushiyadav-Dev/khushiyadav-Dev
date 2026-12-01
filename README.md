@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.png" alt="Khushi Yadav — Cloud + AI/ML Engineer in progress" width="100%" />
+<img src="hero.png" alt="Khushi Yadav — Cloud + AI/ML Engineer in progress" width="100%" />
 
 <br/>
 
